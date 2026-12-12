@@ -92,7 +92,7 @@
 
 ## Образование и сертификаты
 
-- **QA Studio** — программа «Инженер по тестированию» *(август 2026 — н. в., пройдена базовая техническая часть)*
+- **QA Studio** — программа «Инженер по тестированию» *(август 2026 — декабрь 2026)*
 [<img src="/06a8052a05d.png" width="280px" hspace="10px" alt="Сертификат модуль Junior »">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/06a8052a05d.png)
 - **Juniors × ZEVO** — Certificate of Internship, QA Engineer *(декабрь 2026 · 56 часов практики)*
 [<img src="/certificate_en.jpg" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/certificate_en.jpg)
