@@ -71,6 +71,19 @@
 
 ---
 
+## 📊 Статистика GitHub
+
+<div align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=rmukhametshin666-spec&show_icons=true&hide_rank=true&hide=issues,contribs&locale=en&card_width=320&theme=transparent" alt="GitHub Stats" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmukhametshin666-spec&layout=donut&langs_count=6&hide_progress=true&theme=transparent" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rmukhametshin666-spec&theme=transparent" alt="GitHub Activity Graph" />
+</div>
+
+---
+
 ## Образование и сертификаты
 
 - **QA Studio** — программа «Инженер по тестированию» *(август 2026 — н. в., пройдена базовая техническая часть: спринты 1–10)*
