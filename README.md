@@ -96,6 +96,7 @@
   
 [<img src="/04eeac8a5ef.png" width="280px" hspace="10px" alt="Сертификат модуль Junior »">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/04eeac8a5ef.png)
 - **Juniors × ZEVO** — Certificate of Internship, QA Engineer *(декабрь 2026 · 56 часов практики)*
+
 [<img src="/certificate_en.jpg" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/certificate_en.jpg)
 
 - **РГУТиС (Москва)** — Бакалавр, гостиничное дело *(2012 — 2017)*
