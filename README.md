@@ -7,7 +7,6 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@saturdays__son-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/saturdays_son)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rashit--mukhametshin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rashit-mukhametshin/)
 [![HeadHunter](https://img.shields.io/badge/HeadHunter-Резюме-D6001C?style=for-the-badge)](https://hh.ru/resume/e8028e7eff115073490039ed1f3346706c4b54)
-[![Portfolio](https://img.shields.io/badge/QA_Portfolio-Кейсы_и_артефакты-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rmukhametshin666-spec/qa-portfolio)
 
 *Ереван, Армения · Удалённо / Гибрид*
 
@@ -96,7 +95,7 @@
 ## Образование и сертификаты
 
 - **QA Studio** — программа «Инженер по тестированию» *(август 2026 — н. в., пройдена базовая техническая часть)*
-[<img src="/06a8052a05d.png" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/06a8052a05d.png)
+[<img src="/06a8052a05d.png" width="280px" hspace="10px" alt="Сертификат модуль Junior »">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/06a8052a05d.png)
 - **Juniors × ZEVO** — Certificate of Internship, QA Engineer *(декабрь 2026 · 56 часов практики)*
 [<img src="/certificate_en.jpg" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/certificate_en.jpg)
 
