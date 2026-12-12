@@ -33,7 +33,7 @@
 - Спроектировал структурированный кроссплатформенный чек-лист на **180+ проверок** (`P0–P2`) для Web, Android и iOS.
 - Тестировал роли и права доступа (RBAC), биллинг/тарифы/авансы/аннулирование платежей, offline-очередь запросов, валидации и граничные состояния.
 - Локализовывал дефекты на стыке Web / API / Mobile, оформлял баг-репорты и выполнял ретест фиксов.
-[<img src="//certificate_en.jpg" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/certificate_en.jpg)
+[<img src="/certificate_en.jpg" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/certificate_en.jpg)
 
 ---
 
