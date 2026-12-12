@@ -14,6 +14,15 @@
 </div>
 
 ---
+## 📊 Статистика
+
+![](https://github-readme-stats.vercel.app/api?hide_rank=true&hide=issues,contribs&show_icons=true&locale=en&langs_count=8&card_width=320&username=rmukhametshin666-spec)
+![](https://github-readme-stats.vercel.app/api/top-langs/?layout=donut&langs_count=6&hide_progress=true&username=rmukhametshin666-spec)
+![](https://github-readme-activity-graph.vercel.app/graph?&theme=minimal&username=rmukhametshin666-spec)
+
+<br>
+
+---
 
 ## О себе
 
@@ -93,19 +102,6 @@
   <img src="https://docs.testit.software/images/testit_logo_icon_blue.png" title="Test IT" alt="Test IT" width="40" height="40"/>&nbsp;
   <img src="https://avatars.githubusercontent.com/u/48276018?s=200&v=4" title="Miro" alt="Miro" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Markdown-Dark.svg" title="Markdown" alt="Markdown" width="40" height="40"/>
-</div>
-
----
-
-## 📊 Статистика GitHub
-
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=rmukhametshin666-spec&show_icons=true&hide_rank=true&hide=issues,contribs&locale=en&card_width=320&theme=transparent" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmukhametshin666-spec&layout=donut&langs_count=6&hide_progress=true&theme=transparent" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rmukhametshin666-spec&theme=transparent" alt="GitHub Activity Graph" />
 </div>
 
 ---
