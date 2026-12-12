@@ -114,7 +114,7 @@
 
 <div align="center">
 
-Открыт к позиции **Junior / Manual QA Engineer** (удалённо или гибрид/офис в Ереване).  
+Открыт к позиции **Junior / Manual QA Engineer** (удалённо или гибрид/офис).  
 Быстрее всего отвечаю в Telegram: **[@saturdays_son](https://t.me/saturdays_son)**
 
 </div>
