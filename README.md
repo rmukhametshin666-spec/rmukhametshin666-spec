@@ -34,19 +34,6 @@
 - Тестировал роли и права доступа (RBAC), биллинг/тарифы/авансы/аннулирование платежей, offline-очередь запросов, валидации и граничные состояния.
 - Локализовывал дефекты на стыке Web / API / Mobile, оформлял баг-репорты и выполнял ретест фиксов.
 
----
-
-## Что умею
-
-| Направление | Практические навыки |
-|---|---|
-| **Тест-дизайн и документация** | Анализ требований (Shift-Left), MindMap, чек-листы, тест-кейсы, баг-репорты; техники EP, BVA, таблицы решений, переходы состояний, Pairwise |
-| **Web UI и сети** | Chrome DevTools (`Network`, `Console`, `Application`: Cookies, Local/Session Storage, Cache), HTTP/HTTPS, HTML/CSS, проверка вёрстки по Figma, JWT |
-| **API и интеграции** | REST API в Postman (коллекции, окружения, переменные, cURL, pre-request и JS-тесты, Mock Server), Swagger/OpenAPI, SOAP/WSDL в SoapUI, WireMock, Apache Kafka |
-| **Снифферы и отладка** | Charles Proxy (`Breakpoints`, `Map Local`, `Rewrite`, эмуляция 4xx/5xx и медленной сети), локализация Frontend vs Backend |
-| **БД, логи и инфраструктура** | SQL в PostgreSQL/DBeaver (`SELECT`, `JOIN`, `GROUP BY`, `HAVING`), NoSQL (MongoDB, Redis), анализ логов в Kibana, Sentry, Grafana, Jaeger, Linux CLI (`grep`, `tail`), Git, GitLab CI/CD |
-| **Mobile Testing** | Тестирование сборок Android APK и iOS TestFlight, кроссплатформенные проверки, offline-сценарии |
-| **Процессы и таск-трекинг** | Agile/Scrum, Яндекс Трекер, Jira, Confluence, Test IT, Miro, AI-инструменты для ускорения тест-анализа |
 
 ---
 
