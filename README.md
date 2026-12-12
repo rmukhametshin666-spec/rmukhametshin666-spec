@@ -16,7 +16,7 @@
 ## 📊 Статистика
 
 ![](https://github-readme-stats.vercel.app/api?theme=flag-india&hide_rank=true&hide=issues,contribs&show_icons=true&locale=en&langs_count=8&card_width=320&username=rmukhametshin666-spec)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rmukhametshin666-spec&theme=flag-india&layout=compact&langs_count=5)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=rmukhametshin666-spec&theme=flag-india&layout=compact&langs_count=4)
 
 ---
 
