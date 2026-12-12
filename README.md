@@ -108,7 +108,7 @@
 
 - **QA Studio** — программа «Инженер по тестированию» *(август 2026 — н. в., пройдена базовая техническая часть)*
 - **Juniors × ZEVO** — Certificate of Internship, QA Engineer *(декабрь 2026 · 56 часов практики)*
-- [<img src="/certificate_en.jpg" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/certificate_en.jpg)
+[<img src="/certificate_en.jpg" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/rmukhametshin666-spec/rmukhametshin666-spec/refs/heads/main/certificate_en.jpg)
 
 - **РГУТиС (Москва)** — Бакалавр, гостиничное дело *(2012 — 2017)*
 
