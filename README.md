@@ -9,7 +9,7 @@
 [![HeadHunter](https://img.shields.io/badge/HeadHunter-Резюме-D6001C?style=for-the-badge)](https://hh.ru/resume/e8028e7eff115073490039ed1f3346706c4b54)
 [![Portfolio](https://img.shields.io/badge/QA_Portfolio-Кейсы_и_артефакты-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rmukhametshin666-spec/qa-portfolio)
 
-*Ереван, Армения (МСК+1) · Удалённо / Гибрид*
+*Ереван, Армения · Удалённо / Гибрид*
 
 </div>
 
