@@ -2,7 +2,7 @@
 
 # Рашит Мухаметшин — QA Engineer
 
-**Manual QA · Web · REST & SOAP API · Mobile (Android / iOS) · SQL · Logs & Debugging**
+**Junior QA Engineer / Тестировщик**
 
 [![Telegram](https://img.shields.io/badge/Telegram-@saturdays__son-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/saturdays_son)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rashit--mukhametshin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rashit-mukhametshin/)
